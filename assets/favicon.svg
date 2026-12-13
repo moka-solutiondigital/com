@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mLeft" x1="10" y1="46" x2="24" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="mDiag1" x1="20" y1="14" x2="36" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="mDiag2" x1="29" y1="40" x2="46" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="mRight" x1="44" y1="18" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0B2D6B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <path d="M11 26C11 23.6 12.2 21.5 14.1 20.2L22.2 12.8C24.4 10.8 27.8 11.2 29.4 13.7L19.8 41.2C19 43.4 16.6 44.5 14.4 43.8C12.3 43.1 11 41.1 11 38.9V26Z" fill="url(#mLeft)"/>
+  <path d="M22 13C24.2 10.8 27.8 11 29.8 13.3L36.7 22.8C38.3 25 38.2 28.1 36.4 30.2L31.4 36.1C29.5 38.3 26 38.3 24.1 36.1L17.5 28.2C15.8 26.2 15.9 23.2 17.8 21.2L22 13Z" fill="url(#mDiag1)"/>
+  <path d="M29.8 38.1C27.5 35.9 27.3 32.3 29.4 30L42.1 14.5C44.2 12.1 47.8 12.1 49.9 14.4L52.6 17.7C54.5 19.9 54.3 23.2 52.2 25.3L37.7 38.6C35.4 40.6 32 40.4 29.8 38.1Z" fill="url(#mDiag2)"/>
+  <path d="M44.6 25.4C44.6 22.3 47 19.9 50.1 19.9C53.2 19.9 55.6 22.3 55.6 25.4V45.1C55.6 49.4 50.3 51.5 47.3 48.3L45.4 46.2C44.9 45.6 44.6 44.8 44.6 44V25.4Z" fill="url(#mRight)"/>
+</svg>

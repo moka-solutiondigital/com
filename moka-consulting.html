@@ -1,0 +1,2658 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moka Solutions Digital — Your Trusted Partner for Digital Growth</title>
+  <meta name="description"
+    content="Moka Solutions Digital membangun website, optimalisasi Google Ads, aplikasi verifikasi identitas (KYC), sistem proteksi data (DLP), dan dashboard analytics custom berbasis cloud sejak 2019.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="shortcut icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+
+      --blue-50: #F2F8FF;
+      --blue-100: #E1EFFD;
+      --blue-200: #C6E0FA;
+      --blue-300: #9DC7F2;
+      --blue-400: #5EA0E8;
+      --blue-500: #256EC2;
+      --blue-600: #1B569D;
+      --blue-700: #143F75;
+      --blue-800: #0E2C54;
+      --blue-900: #091D38;
+      --blue-950: #051224;
+
+      --sky-accent: #7CC4FF;
+      --white: #FFFFFF;
+
+      --ink-dark: #0A213E;
+      --ink-muted: #3F5875;
+      --ink-light: #F4F8FD;
+      --ink-light-muted: #C2D7EE;
+
+      --border-light: rgba(20, 63, 117, .14);
+      --border-light-strong: rgba(20, 63, 117, .26);
+      --border-dark: rgba(198, 224, 250, .18);
+      --border-dark-strong: rgba(198, 224, 250, .32);
+
+      --shadow-sm: 0 2px 10px rgba(9, 29, 56, .06);
+      --shadow-md: 0 16px 40px -18px rgba(9, 29, 56, .22), 0 2px 8px rgba(9, 29, 56, .06);
+      --shadow-lg: 0 24px 60px -24px rgba(5, 18, 36, .42);
+
+      --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+      --font-body: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      --wrap: 1140px;
+      --gutter: 24px;
+      --radius: 8px;
+      --radius-lg: 14px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--blue-950)
+    }
+
+    body {
+      margin: 0;
+      background: var(--blue-50);
+      color: var(--ink-dark);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      * {
+        animation: none !important;
+        transition: none !important
+      }
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: var(--font-display);
+      text-wrap: balance;
+      margin: 0;
+      letter-spacing: -0.02em;
+      line-height: 1.14;
+    }
+
+    p {
+      margin: 0
+    }
+
+    a {
+      color: inherit
+    }
+
+    img {
+      max-width: 100%
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--wrap);
+      margin-inline: auto;
+      padding-inline: var(--gutter)
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--blue-500);
+      margin: 0 0 14px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--blue-400), var(--blue-600));
+    }
+
+    .section {
+      position: relative;
+      padding-block: clamp(64px, 8.5vw, 108px);
+      overflow-x: clip;
+    }
+
+    .section-head {
+      max-width: 64ch;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: clamp(34px, 5vw, 56px);
+    }
+
+    .section-head h2 {
+      font-size: clamp(28px, 3.6vw, 42px);
+      font-weight: 700;
+    }
+
+    .section-head p {
+      font-size: clamp(16px, 1.6vw, 18.5px);
+      color: var(--ink-muted);
+    }
+
+    .layer-dark {
+      color: var(--ink-light)
+    }
+
+    .layer-dark h2,
+    .layer-dark h3,
+    .layer-dark h4 {
+      color: var(--white)
+    }
+
+    .layer-dark .section-head p {
+      color: var(--ink-light-muted)
+    }
+
+    .layer-dark .eyebrow {
+      color: var(--sky-accent)
+    }
+
+    .layer-dark .eyebrow::before {
+      background: linear-gradient(90deg, var(--sky-accent), rgba(124, 196, 255, .25))
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 40;
+      background: rgba(242, 248, 255, .88);
+      backdrop-filter: saturate(1.6) blur(14px);
+      -webkit-backdrop-filter: saturate(1.6) blur(14px);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 4px 24px -18px rgba(9, 29, 56, .28);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 22px
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 18px;
+      color: var(--ink-dark);
+      flex: none;
+    }
+
+    .brand .mark {
+      width: 38px;
+      height: 38px;
+      flex: none;
+      display: block;
+      border-radius: 9px;
+      background: #FFFFFF;
+      padding: 2px;
+      box-shadow: 0 4px 12px rgba(27, 86, 157, .22);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.12
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--blue-500);
+      margin-top: 2px;
+    }
+
+    .site-footer .brand-sub {
+      color: var(--sky-accent)
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 15px;
+      font-weight: 600;
+      padding-block: 6px;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: color .18s ease, border-color .18s ease;
+    }
+
+    .nav a:hover {
+      color: var(--blue-700);
+      border-bottom-color: var(--blue-500)
+    }
+
+    .nav-cta {
+      display: inline-flex
+    }
+
+    .nav a.nav-cta:hover {
+      color: var(--white);
+      border-bottom-color: transparent
+    }
+
+    .menu-btn {
+      display: none;
+      background: rgba(255, 255, 255, .72);
+      border: 1px solid var(--border-light-strong);
+      border-radius: var(--radius);
+      padding: 8px 10px;
+      color: var(--ink-dark);
+      cursor: pointer;
+    }
+
+    .menu-btn svg {
+      display: block
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: stretch;
+      background: rgba(255, 255, 255, .68);
+      border: 1px solid var(--border-light-strong);
+      border-radius: 99px;
+      overflow: hidden;
+      flex: none;
+    }
+
+    .lang-switch button {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: .1em;
+      padding: 7px 12px;
+      background: transparent;
+      border: 0;
+      color: var(--ink-muted);
+      cursor: pointer;
+      line-height: 1;
+      transition: background-color .18s ease, color .18s ease;
+    }
+
+    .lang-switch button:hover {
+      color: var(--blue-700)
+    }
+
+    .lang-switch button[aria-pressed="true"] {
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      color: var(--white);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+      padding: 13px 24px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease, color .18s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      color: var(--white);
+      box-shadow: 0 8px 20px -10px rgba(20, 63, 117, .65), inset 0 1px 0 rgba(255, 255, 255, .22);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      box-shadow: 0 12px 26px -10px rgba(14, 44, 84, .72), inset 0 1px 0 rgba(255, 255, 255, .22);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, .72);
+      color: var(--blue-800);
+      border-color: var(--border-light-strong);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-ghost:hover {
+      background: var(--white);
+      border-color: var(--blue-500);
+      color: var(--blue-700);
+      transform: translateY(-1px);
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: var(--white);
+      box-shadow: 0 8px 20px -10px rgba(18, 140, 126, .65), inset 0 1px 0 rgba(255, 255, 255, .22);
+    }
+
+    .btn-wa:hover {
+      background: linear-gradient(135deg, #22C35E, #0E7A6D);
+      transform: translateY(-1px);
+    }
+
+    .btn-sm {
+      padding: 9px 18px;
+      font-size: 14px
+    }
+
+    .btn:active {
+      transform: translateY(0)
+    }
+
+    .btn:disabled {
+      opacity: .65;
+      cursor: not-allowed;
+      transform: none
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--blue-500);
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+
+    /* Layer 1: Hero (Ice Blue -> Sky Blue) */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(62% 75% at 86% 18%, rgba(94, 160, 232, .28) 0%, transparent 65%),
+        radial-gradient(48% 60% at 12% 85%, rgba(198, 224, 250, .55) 0%, transparent 70%),
+        linear-gradient(180deg, #F5FAFF 0%, #E4F1FE 55%, #CFE4FA 100%);
+      border-bottom: 1px solid rgba(20, 63, 117, .1);
+    }
+
+    #heroCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 0;
+      pointer-events: none;
+      mask-image: linear-gradient(100deg, transparent 0%, transparent 30%, #000 66%);
+      -webkit-mask-image: linear-gradient(100deg, transparent 0%, transparent 30%, #000 66%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      padding-block: clamp(64px, 9.5vw, 116px) clamp(56px, 7.5vw, 92px);
+      display: grid;
+      gap: clamp(40px, 5vw, 68px);
+      grid-template-columns: minmax(0, 1.14fr) minmax(0, .86fr);
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 5.4vw, 60px);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--blue-900);
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero .lede {
+      color: var(--ink-muted);
+      font-size: clamp(17px, 1.9vw, 20px);
+      max-width: 54ch;
+      margin-top: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-light);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: .07em;
+      color: var(--blue-700);
+      text-transform: uppercase;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    .hero-meta span::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--blue-500);
+      opacity: .7;
+    }
+
+    .panel {
+      position: relative;
+      background: rgba(255, 255, 255, .9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, .95);
+      border-radius: var(--radius-lg);
+      padding: 30px 28px 24px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .panel::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--blue-300), var(--blue-500), var(--blue-800));
+    }
+
+    .panel h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--blue-900);
+      letter-spacing: .01em
+    }
+
+    .panel .panel-sub {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      color: var(--blue-500);
+      margin-top: 6px;
+    }
+
+    .stat-list {
+      display: grid;
+      gap: 0;
+      margin-top: 22px
+    }
+
+    .stat {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 15px 0;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .stat:first-child {
+      border-top: 0;
+      padding-top: 4px
+    }
+
+    .stat dt {
+      color: var(--ink-muted);
+      font-size: 14.5px
+    }
+
+    .stat dd {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 28px;
+      color: var(--blue-800);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .stat dd span {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--blue-500);
+      margin-left: 2px
+    }
+
+    .stat dd.dd-text {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--blue-600)
+    }
+
+    /* Layer 2: Clients Strip */
+    .clients {
+      background: linear-gradient(180deg, #C7DFF7 0%, #BAD6F3 100%);
+      border-bottom: 1px solid rgba(20, 63, 117, .14);
+    }
+
+    .clients-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 30px;
+      padding-block: 24px
+    }
+
+    .clients-label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--blue-700);
+      margin-right: 4px;
+    }
+
+    .clients ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 28px;
+      align-items: center
+    }
+
+    .clients li {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--blue-900);
+      opacity: .9;
+      letter-spacing: .01em;
+      transition: opacity .18s ease;
+    }
+
+    .clients li:hover {
+      opacity: 1
+    }
+
+    .brand-mark-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .58);
+      border: 1px solid rgba(20, 63, 117, .12);
+    }
+
+    .client-logo-byd {
+      height: 17px;
+      width: auto;
+      display: block
+    }
+
+    .client-logo-toyota {
+      height: 23px;
+      width: auto;
+      display: block
+    }
+
+    .client-badge-icon {
+      width: 18px;
+      height: 18px;
+      color: var(--blue-600);
+      flex: none;
+      opacity: .85
+    }
+
+    /* Layer 3: Services */
+    .layer-services {
+      background:
+        radial-gradient(50% 60% at 10% 10%, rgba(255, 255, 255, .65) 0%, transparent 70%),
+        linear-gradient(180deg, #EAF3FD 0%, #D8E9FA 55%, #C6DEF7 100%);
+    }
+
+    .services-grid {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service {
+      position: relative;
+      background: rgba(255, 255, 255, .94);
+      border: 1px solid rgba(255, 255, 255, .95);
+      border-radius: var(--radius-lg);
+      padding: 32px 30px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+
+    .service::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--blue-300), var(--blue-600));
+      opacity: .65;
+      transition: opacity .22s ease;
+    }
+
+    .service:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(37, 110, 194, .28);
+    }
+
+    .service:hover::before {
+      opacity: 1
+    }
+
+    .service-wide {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: auto minmax(0, 1.2fr) minmax(0, .8fr);
+      column-gap: 26px;
+      row-gap: 10px;
+      align-items: center;
+    }
+
+    .service-wide .icon-box {
+      margin-bottom: 0
+    }
+
+    .service-wide-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 8px
+    }
+
+    .service-wide .tags {
+      margin-top: 0;
+      padding-top: 0;
+      justify-content: flex-end
+    }
+
+    .icon-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #E2F0FE 0%, #CBE2FB 100%);
+      border: 1px solid rgba(37, 110, 194, .18);
+      color: var(--blue-600);
+      margin-bottom: 4px;
+    }
+
+    .service .icon {
+      width: 26px;
+      height: 26px;
+      flex: none
+    }
+
+    .service h3 {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--blue-900)
+    }
+
+    .service p {
+      color: var(--ink-muted);
+      font-size: 16px
+    }
+
+    .service .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 8px
+    }
+
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--blue-700);
+      background: rgba(225, 239, 253, .75);
+      border: 1px solid rgba(27, 86, 157, .18);
+      border-radius: 99px;
+      padding: 4px 11px;
+      white-space: nowrap;
+    }
+
+    /* Layer 4: About */
+    .layer-about {
+      background:
+        radial-gradient(55% 65% at 88% 20%, rgba(255, 255, 255, .28) 0%, transparent 70%),
+        linear-gradient(180deg, #C3DCF7 0%, #A9CCF0 52%, #8EBBE9 100%);
+      border-top: 1px solid rgba(255, 255, 255, .4);
+    }
+
+    .layer-about .eyebrow {
+      color: var(--blue-800)
+    }
+
+    .layer-about .eyebrow::before {
+      background: linear-gradient(90deg, var(--blue-600), var(--blue-800))
+    }
+
+    .layer-about .section-head h2 {
+      color: var(--blue-950)
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+      gap: clamp(36px, 5vw, 64px);
+      align-items: start;
+    }
+
+    .about-copy p+p {
+      margin-top: 18px
+    }
+
+    .about-copy p {
+      color: var(--blue-900);
+      font-size: 17.5px;
+      opacity: .92
+    }
+
+    .about-copy strong {
+      color: var(--blue-950);
+      font-weight: 700
+    }
+
+    .about .tag {
+      background: rgba(255, 255, 255, .78);
+      border-color: rgba(14, 44, 84, .2);
+      color: var(--blue-900);
+    }
+
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 28px
+    }
+
+    .cert {
+      background: rgba(255, 255, 255, .94);
+      border: 1px solid rgba(255, 255, 255, .95);
+      border-radius: var(--radius-lg);
+      padding: 30px 28px 16px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cert h3 {
+      font-size: 18.5px;
+      font-weight: 700;
+      color: var(--blue-900)
+    }
+
+    .cert>p {
+      color: var(--ink-muted);
+      font-size: 15px;
+      margin-top: 6px
+    }
+
+    .cert-list {
+      margin-top: 20px
+    }
+
+    .cert-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 15px 0;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .cert-list li svg {
+      width: 20px;
+      height: 20px;
+      color: var(--blue-500);
+      flex: none;
+      margin-top: 3px
+    }
+
+    .cert-list .c-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--blue-900);
+      display: block;
+    }
+
+    .cert-list .c-sub {
+      color: var(--ink-muted);
+      font-size: 14.5px;
+      display: block;
+      margin-top: 2px
+    }
+
+    /* Layer 5: Experience */
+    .layer-experience {
+      background:
+        radial-gradient(60% 70% at 15% 15%, rgba(124, 196, 255, .16) 0%, transparent 68%),
+        linear-gradient(180deg, #2B67A4 0%, #1F528B 54%, #184274 100%);
+      border-top: 1px solid rgba(255, 255, 255, .14);
+    }
+
+    .exp {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-dark);
+      background: rgba(9, 29, 56, .26);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      overflow: hidden;
+      box-shadow: 0 18px 44px -26px rgba(5, 18, 36, .65);
+    }
+
+    .exp-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, .95fr) minmax(0, 1.65fr);
+      gap: 20px;
+      padding: 22px 26px;
+      align-items: center;
+      border-top: 1px solid rgba(198, 224, 250, .14);
+      transition: background-color .18s ease;
+    }
+
+    .exp-row:first-child {
+      border-top: 0
+    }
+
+    .exp-row:not(.exp-head):hover {
+      background: rgba(255, 255, 255, .07)
+    }
+
+    .exp-head {
+      background: rgba(5, 18, 36, .28);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--sky-accent);
+      padding-block: 15px;
+    }
+
+    .exp-client {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--white)
+    }
+
+    .exp-client-brand {
+      display: inline-flex;
+      align-items: center
+    }
+
+    .exp-brand-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 13px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .12);
+      border: 1px solid rgba(198, 224, 250, .24);
+      color: var(--white);
+      font-size: 16px;
+    }
+
+    .exp-brand-chip .client-logo-byd {
+      height: 16px
+    }
+
+    .exp-brand-chip .client-logo-toyota {
+      height: 22px
+    }
+
+    .exp-sector {
+      color: var(--ink-light-muted);
+      font-size: 15px
+    }
+
+    .exp-scope {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--white)
+    }
+
+    .exp-scope span {
+      display: block;
+      font-weight: 400;
+      color: var(--ink-light-muted);
+      font-size: 14.5px;
+      margin-top: 4px
+    }
+
+    /* Layer 6: Why Us */
+    .layer-why {
+      background:
+        radial-gradient(55% 65% at 85% 25%, rgba(94, 160, 232, .14) 0%, transparent 70%),
+        linear-gradient(180deg, #163C6B 0%, #102F57 58%, #0C2547 100%);
+      border-top: 1px solid rgba(198, 224, 250, .1);
+    }
+
+    .why {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .why-item {
+      position: relative;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 28px 26px;
+      border-radius: var(--radius-lg);
+      background: rgba(255, 255, 255, .05);
+      border: 1px solid var(--border-dark);
+      overflow: hidden;
+      transition: transform .2s ease, background-color .2s ease, border-color .2s ease;
+    }
+
+    .why-item::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--sky-accent), rgba(94, 160, 232, .2));
+    }
+
+    .why-item:hover {
+      transform: translateY(-3px);
+      background: rgba(255, 255, 255, .09);
+      border-color: var(--border-dark-strong);
+    }
+
+    .why-item .num {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: .1em;
+      color: var(--sky-accent);
+      background: rgba(124, 196, 255, .12);
+      border: 1px solid rgba(124, 196, 255, .28);
+      border-radius: 8px;
+      padding: 6px 10px;
+      flex: none;
+    }
+
+    .why-item h3 {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px
+    }
+
+    .why-item p {
+      color: var(--ink-light-muted);
+      font-size: 16px
+    }
+
+    /* Layer 7: Contact */
+    .layer-contact {
+      background:
+        radial-gradient(50% 60% at 15% 80%, rgba(37, 110, 194, .2) 0%, transparent 70%),
+        linear-gradient(180deg, #0B2242 0%, #081A33 65%, #061428 100%);
+      border-top: 1px solid rgba(198, 224, 250, .1);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr);
+      gap: clamp(36px, 5vw, 64px);
+      align-items: start;
+    }
+
+    .contact-info li {
+      padding: 20px 0;
+      border-top: 1px solid rgba(198, 224, 250, .14)
+    }
+
+    .contact-info li:first-child {
+      border-top: 0;
+      padding-top: 4px
+    }
+
+    .contact-info .k {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--sky-accent);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .contact-info .v {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 19px;
+      color: var(--white);
+      text-decoration: none;
+      word-break: break-word;
+      transition: color .18s ease;
+    }
+
+    .contact-info a.v:hover {
+      color: var(--sky-accent)
+    }
+
+    .contact-wa-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 4px
+    }
+
+    .contact-wa-link svg {
+      width: 20px;
+      height: 20px;
+      flex: none;
+      color: #25D366
+    }
+
+    .contact-li-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 4px
+    }
+
+    .contact-li-link svg {
+      width: 20px;
+      height: 20px;
+      flex: none;
+      color: #60A5FA
+    }
+
+    .contact-note {
+      color: var(--ink-light-muted);
+      font-size: 15px;
+      margin-top: 24px;
+      padding: 14px 16px;
+      border-radius: var(--radius);
+      background: rgba(124, 196, 255, .08);
+      border: 1px solid rgba(124, 196, 255, .18);
+    }
+
+    form {
+      background: var(--white);
+      color: var(--ink-dark);
+      border: 1px solid rgba(255, 255, 255, .95);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 18px
+    }
+
+    .field label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--blue-700);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      font-family: var(--font-body);
+      font-size: 16px;
+      color: var(--ink-dark);
+      background: var(--blue-50);
+      border: 1px solid var(--border-light-strong);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      width: 100%;
+      transition: border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 112px
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: var(--ink-muted);
+      opacity: .72
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      background: var(--white);
+      border-color: var(--blue-500);
+      box-shadow: 0 0 0 3px rgba(37, 110, 194, .16);
+      outline: none;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 16px
+    }
+
+    .form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px
+    }
+
+    .form-actions .btn {
+      width: 100%;
+      padding-block: 14px
+    }
+
+    .form-status {
+      font-size: 14.5px;
+      margin-top: 14px;
+      color: var(--ink-muted);
+      min-height: 1.2em
+    }
+
+    .form-status[data-state="ok"] {
+      color: var(--blue-600);
+      font-weight: 600
+    }
+
+    .form-status[data-state="error"] {
+      color: #B91C1C;
+      font-weight: 600
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--blue-950);
+      color: var(--ink-light-muted);
+      border-top: 1px solid rgba(198, 224, 250, .12);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 32px;
+      align-items: center;
+      justify-content: space-between;
+      padding-block: 30px;
+      font-size: 14.5px;
+    }
+
+    .site-footer .brand {
+      color: var(--white)
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      transition: color .18s ease
+    }
+
+    .footer-links a:hover {
+      color: var(--sky-accent)
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 50;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: var(--white);
+      box-shadow: 0 10px 26px -6px rgba(18, 140, 126, .65);
+      text-decoration: none;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .wa-float:hover {
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 14px 32px -6px rgba(18, 140, 126, .78)
+    }
+
+    .wa-float svg {
+      width: 28px;
+      height: 28px
+    }
+
+    /* Subtle reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0)
+    }
+
+    @media (max-width:1040px) {
+      .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px
+      }
+
+      #heroCanvas {
+        opacity: .48;
+        mask-image: linear-gradient(180deg, transparent 0%, #000 55%);
+        -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 55%)
+      }
+
+      .about {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .header-right {
+        gap: 12px
+      }
+
+      .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: rgba(245, 250, 255, .98);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--border-light);
+        padding: 8px var(--gutter) 18px;
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav[hidden] {
+        display: none
+      }
+
+      .nav a {
+        padding: 13px 0;
+        border-bottom: 1px solid var(--border-light)
+      }
+
+      .nav a:hover {
+        border-bottom-color: var(--border-light)
+      }
+
+      .nav-cta {
+        margin-top: 14px
+      }
+
+      .menu-btn {
+        display: inline-flex
+      }
+
+      .header-inner {
+        position: relative
+      }
+    }
+
+    @media (max-width:760px) {
+      .services-grid {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .service-wide {
+        grid-template-columns: minmax(0, 1fr);
+        align-items: start
+      }
+
+      .service-wide .tags {
+        justify-content: flex-start;
+        padding-top: 6px
+      }
+
+      .why {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .exp-head {
+        display: none
+      }
+
+      .exp-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+        padding: 18px 20px
+      }
+
+      .form-row {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .form-actions {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      form {
+        padding: 24px 20px
+      }
+    }
+
+    @media (max-width:460px) {
+      :root {
+        --gutter: 18px
+      }
+
+      body {
+        font-size: 16px
+      }
+
+      .brand {
+        font-size: 15.5px;
+        gap: 9px
+      }
+
+      .brand .mark {
+        width: 34px;
+        height: 34px
+      }
+
+      .brand-sub {
+        font-size: 9px
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img class="mark" src="assets/favicon.svg" alt="Moka Solutions Digital" width="38" height="38">
+        <span class="brand-text">
+          <span>Moka Solutions Digital</span>
+          <span class="brand-sub">Since 2019</span>
+        </span>
+      </a>
+
+      <div class="header-right">
+        <nav class="nav" id="primaryNav" aria-label="Navigasi utama">
+          <a href="#layanan" data-i18n="nav.services">Layanan</a>
+          <a href="#tentang" data-i18n="nav.about">Tentang Kami</a>
+          <a href="#pengalaman" data-i18n="nav.experience">Pengalaman</a>
+          <a href="#keunggulan" data-i18n="nav.why">Keunggulan</a>
+          <a class="btn btn-primary btn-sm nav-cta" href="#kontak" data-i18n="nav.cta">Konsultasi Gratis</a>
+        </nav>
+
+        <div class="lang-switch" id="langSwitch" role="group" data-i18n-label="lang.label" aria-label="Pilih bahasa">
+          <button type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="primaryNav"
+          data-i18n-label="nav.menu" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow" data-i18n="hero.eyebrow">Konsultan Teknologi &amp; Data</p>
+          <h1 data-i18n-html="hero.title">Teknologi yang rapi,<br>data yang bisa <em>dipercaya</em>.</h1>
+          <p class="lede" data-i18n="hero.lede">Moka Solutions Digital membangun website, optimalisasi Google Ads,
+            aplikasi verifikasi identitas (KYC), sistem proteksi data (DLP), dan dashboard analytics custom — dirancang
+            oleh tim yang terbiasa menangani sistem produksi.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#kontak">
+              <span data-i18n="hero.cta1">Konsultasi Gratis</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#layanan" data-i18n="hero.cta2">Lihat Layanan</a>
+          </div>
+          <p class="hero-meta">
+            <span>Web Development</span>
+            <span>Google Ads</span>
+            <span>KYC</span>
+            <span>DLP</span>
+            <span>Event Analytics &amp; GIS</span>
+          </p>
+        </div>
+
+        <aside class="panel" data-i18n-label="panel.aria" aria-label="Ringkasan rekam jejak">
+          <h3 data-i18n="panel.title">Rekam Jejak Singkat</h3>
+          <p class="panel-sub" data-i18n="panel.sub">Otomotif · Pendidikan · Retail · Sosial</p>
+          <dl class="stat-list">
+            <div class="stat">
+              <dt data-i18n="panel.k1">Klien yang telah dilayani</dt>
+              <dd>6<span>+</span></dd>
+            </div>
+            <div class="stat">
+              <dt data-i18n="panel.k2">Lini layanan utama</dt>
+              <dd>5</dd>
+            </div>
+            <div class="stat">
+              <dt data-i18n="panel.k3">Sektor industri yang ditangani</dt>
+              <dd>5</dd>
+            </div>
+            <div class="stat">
+              <dt data-i18n="panel.k4">Model pengerjaan</dt>
+              <dd class="dd-text" data-i18n="panel.v4">Custom</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="clients" data-i18n-label="clients.aria" aria-label="Klien dan mitra">
+      <div class="wrap clients-inner">
+        <span class="clients-label" data-i18n="clients.label">Dipercaya oleh</span>
+        <ul>
+          <li class="brand-mark-wrap" aria-label="BYD">
+            <svg class="client-logo-byd" viewBox="0 0 1920 480" fill="currentColor" role="img" aria-label="BYD">
+              <title>BYD</title>
+              <path transform="matrix(17.307692,0,0,17.307692,60.000016,61.073857)"
+                d="M 23.46,0.377 C 21.84,0.347 14.81,0.327 10.71,0.327 H 0 v 3.85 c 8.62,0 18.85,-0.02 23.33,0.05 0.8,0.01 1.59,0.09 2.22,0.65 0.59,0.52 0.79,1.34 0.53,2.05 -0.42,1.15 -1.59,1.43 -2.75,1.45 -1.78,0.03 -6.65,0.04 -10.29,0.04 -8.93,0.01 -5.06,0 -13.04,0 v 3.84 c 8.62,0 18.87,-0.02 23.33,0.05 1.39,0.02 2.86,0.5 2.86,2.06 0,1.56 -1.47,2.06 -2.86,2.08 -4.45,0.07 -14.71,0.05 -23.33,0.05 v 3.85 c 8.65,0 19.97,0.03 23.46,-0.05 1.84,-0.04 4.57,-0.51 6.15,-2.91 1.49,-2.25 1.13,-5.18 -0.83,-7.05 1.96,-1.88 2.32,-4.81 0.83,-7.05 -1.59,-2.4 -4.31,-2.86 -6.15,-2.91 z M 92.18,0.435 C 89.9,0.385 86.45,0.355 83.41,0.345 75.99,0.315 80.45,0.325 73.38,0.325 v 3.86 c 7.53,0 12.8,-0.06 18.61,0.1 1.71,0.05 3.54,0.23 5.19,1.37 1.56,1.08 2.49,2.81 2.49,4.67 0,1.86 -0.9,3.59 -2.46,4.68 -1.65,1.14 -3.48,1.32 -5.19,1.37 -5.81,0.16 -11.09,0.1 -18.61,0.1 l -0.03,3.86 c 7.57,0 13.01,0.03 18.8,-0.11 2.32,-0.05 5.17,-0.32 7.81,-2.21 2.5,-1.79 4.01,-4.6 4.01,-7.7 0,-3.1 -1.51,-5.91 -4.01,-7.7 v 0.03 C 97.36,0.755 94.5,0.485 92.18,0.435 Z M 39.61,6.267 c -0.01,-1.86 0,-4.06 0,-5.94 h -4.45 c 0,1.9 -0.04,5.76 0.04,7.63 0.15,3.62 1.33,4.75 5.03,4.88 2.57,0.09 4.6,0.06 8.15,0.05 v -3.88 c -2.84,0 -4,0 -6.1,-0.03 -2.02,-0.04 -2.66,-0.7 -2.67,-2.71 z m 16.46,2.74 z m 0.01,3.88 z m -0.02,0 z m -0.01,-3.88 z m 0.02,0 c 2.08,0 4.62,-0.01 5.58,-0.03 2.02,-0.04 2.66,-0.68 2.67,-2.64 h 0.03 v -6.01 h 4.44 v 5.84 c -0.01,0.68 -0.02,1.3 -0.04,1.79 -0.15,3.65 -1.34,4.76 -5.27,4.88 -1.28,0.05 -4.68,0.05 -7.4,0.05 h -0.53 v 7.46 H 50.32 V 9.007 Z" />
+            </svg>
+          </li>
+          <li class="brand-mark-wrap" aria-label="Toyota">
+            <svg class="client-logo-toyota" viewBox="0 0 60 39" fill="currentColor" role="img" aria-label="Toyota logo">
+              <title>Toyota</title>
+              <path
+                d="M 30 0.269531 C 13.585938 0.269531 0.277344 8.878906 0.277344 19.496094 C 0.277344 30.117188 13.585938 38.730469 30 38.730469 C 46.414062 38.730469 59.722656 30.121094 59.722656 19.496094 C 59.722656 8.871094 46.414062 0.269531 30 0.269531 Z M 30 30.476562 C 27.558594 30.476562 25.566406 25.667969 25.441406 19.617188 C 26.910156 19.746094 28.4375 19.816406 30 19.816406 C 31.5625 19.816406 33.089844 19.746094 34.558594 19.617188 C 34.433594 25.664062 32.441406 30.476562 30 30.476562 Z M 25.742188 14.8125 C 26.40625 10.535156 28.0625 7.5 30 7.5 C 31.9375 7.5 33.59375 10.535156 34.257812 14.8125 C 32.894531 14.933594 31.472656 15 30 15 C 28.527344 15 27.105469 14.933594 25.742188 14.8125 Z M 30 3.050781 C 26.8125 3.050781 24.09375 7.824219 23.089844 14.488281 C 17.046875 13.546875 12.828125 11.398438 12.828125 8.902344 C 12.828125 5.535156 20.515625 2.804688 30 2.804688 C 39.484375 2.804688 47.171875 5.535156 47.171875 8.902344 C 47.171875 11.398438 42.953125 13.546875 36.910156 14.488281 C 35.90625 7.824219 33.1875 3.050781 30 3.050781 Z M 4.539062 18.777344 C 4.539062 15.519531 5.792969 12.460938 7.976562 9.835938 C 7.953125 10.019531 7.9375 10.207031 7.9375 10.394531 C 7.9375 14.5 14.09375 18 22.683594 19.289062 C 22.675781 19.585938 22.675781 19.886719 22.675781 20.1875 C 22.675781 27.839844 24.820312 34.320312 27.785156 36.519531 C 14.757812 35.734375 4.539062 28.089844 4.539062 18.777344 Z M 32.214844 36.519531 C 35.179688 34.320312 37.324219 27.839844 37.324219 20.1875 C 37.324219 19.882812 37.320312 19.585938 37.316406 19.289062 C 45.902344 18 52.0625 14.503906 52.0625 10.394531 C 52.0625 10.207031 52.046875 10.019531 52.023438 9.835938 C 54.207031 12.46875 55.460938 15.519531 55.460938 18.777344 C 55.460938 28.089844 45.242188 35.734375 32.214844 36.519531 Z" />
+            </svg>
+            <span>TOYOTA</span>
+          </li>
+          <li>
+            <svg class="client-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="7" width="18" height="13" rx="2" />
+              <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" />
+            </svg>
+            UMKM Consulting
+          </li>
+          <li>
+            <svg class="client-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10L12 5 2 10l10 5 10-5z" />
+              <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+            </svg>
+            <span data-i18n="clients.school">Sekolah Swasta</span>
+          </li>
+          <li>
+            <svg class="client-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9l1-5h16l1 5" />
+              <path d="M3 9a3 3 0 006 0 3 3 0 006 0 3 3 0 006 0" />
+              <path d="M5 12v8h14v-8" />
+            </svg>
+            <span data-i18n="clients.retail">Retail Stores</span>
+          </li>
+          <li>
+            <svg class="client-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+            </svg>
+            Community Charity
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section layer-services" id="layanan">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="svc.eyebrow">Layanan</p>
+          <h2 data-i18n="svc.title">Lima lini layanan, satu standar pengerjaan</h2>
+          <p data-i18n="svc.desc">Setiap proyek kami tangani end-to-end: dari perumusan kebutuhan, arsitektur sistem,
+            pengembangan, hingga serah terima dan pendampingan tim internal Anda.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service reveal">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="5.5" width="25" height="21" rx="2.5" />
+                <path d="M3.5 11.5h25" />
+                <circle cx="7.5" cy="8.5" r=".9" fill="currentColor" stroke="none" />
+                <circle cx="10.6" cy="8.5" r=".9" fill="currentColor" stroke="none" />
+                <path d="M13 22l-3.2-3.2L13 15.6M19 15.6l3.2 3.2L19 22" />
+              </svg>
+            </div>
+            <h3 data-i18n="svc1.title">Pengembangan Website</h3>
+            <p data-i18n="svc1.desc">Company profile, landing page, hingga web app custom. Dibangun responsif, cepat
+              diakses, ramah SEO, dan mudah dikelola tim Anda sendiri.</p>
+            <div class="tags"><span class="tag">Company Profile</span><span class="tag">Landing Page</span><span
+                class="tag">Web App</span></div>
+          </article>
+
+          <article class="service reveal">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="6.5" width="25" height="19" rx="2.5" />
+                <circle cx="11.5" cy="14" r="3.2" />
+                <path d="M6.6 21.4c.8-2.2 2.7-3.4 4.9-3.4s4.1 1.2 4.9 3.4M20 13h5.2M20 17h3.6" />
+              </svg>
+            </div>
+            <h3 data-i18n="svc2.title">Aplikasi KYC</h3>
+            <p data-i18n="svc2.desc">Solusi verifikasi identitas digital: pemeriksaan dokumen, pencocokan wajah, dan
+              alur onboarding nasabah yang terekam rapi untuk kebutuhan audit.</p>
+            <div class="tags"><span class="tag" data-i18n="svc2.t1">Verifikasi Identitas</span><span
+                class="tag">Onboarding</span><span class="tag">Audit Trail</span></div>
+          </article>
+
+          <article class="service reveal">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 3.5l10 3.8v7.9c0 6-4.2 10.6-10 13.3-5.8-2.7-10-7.3-10-13.3V7.3z" />
+                <rect x="12" y="14.4" width="8" height="6.6" rx="1.4" />
+                <path d="M13.8 14.4v-2.1a2.2 2.2 0 014.4 0v2.1" />
+              </svg>
+            </div>
+            <h3 data-i18n="svc3.title">Aplikasi DLP</h3>
+            <p data-i18n="svc3.desc">Data Loss Prevention untuk mencegah kebocoran informasi sensitif: klasifikasi data,
+              kontrol akses, pemantauan aktivitas, dan notifikasi dini.</p>
+            <div class="tags"><span class="tag" data-i18n="svc3.t1">Klasifikasi Data</span><span class="tag"
+                data-i18n="svc3.t2">Kontrol Akses</span><span class="tag">Monitoring</span></div>
+          </article>
+
+          <article class="service reveal">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 26V6M4 26h24" />
+                <path d="M8.5 21.5V16M14 21.5v-9M19.5 21.5v-5.5" />
+                <path d="M27 8.6c0 3.1-3.3 6.4-3.3 6.4s-3.3-3.3-3.3-6.4a3.3 3.3 0 016.6 0z" />
+                <circle cx="23.7" cy="8.5" r="1.15" />
+              </svg>
+            </div>
+            <h3 data-i18n="svc4.title">Dashboard Analytics</h3>
+            <p data-i18n="svc4.desc">Kustomisasi dashboard untuk Event Analytics dan GIS: visualisasi peta, metrik
+              operasional, dan laporan yang siap dipakai untuk mengambil keputusan.</p>
+            <div class="tags"><span class="tag">Event Analytics</span><span class="tag" data-i18n="svc4.t2">GIS &amp;
+                Peta</span><span class="tag">Operational</span></div>
+          </article>
+
+          <article class="service service-wide reveal">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="16" cy="16" r="11.5" />
+                <circle cx="16" cy="16" r="6.5" />
+                <circle cx="16" cy="16" r="2" fill="currentColor" stroke="none" />
+                <path d="M24 8l-6.5 6.5M20 7h5v5" />
+              </svg>
+            </div>
+            <div class="service-wide-copy">
+              <h3 data-i18n="svc5.title">Google Ads Optimization</h3>
+              <p data-i18n="svc5.desc">Optimalisasi kampanye Google Ads berbasis data konversi untuk meningkatkan
+                penjualan secara efektif — terbukti mendukung performa penjualan website klien otomotif seperti BYD dan
+                Toyota.</p>
+            </div>
+            <div class="tags"><span class="tag">Search Ads</span><span class="tag" data-i18n="svc5.t2">Pelacakan
+                Konversi</span><span class="tag">ROAS</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section layer-about" id="tentang">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="abt.eyebrow">Tentang Kami</p>
+          <h2 data-i18n="abt.title">Tim data engineering &amp; cloud, bukan sekadar pembuat tampilan</h2>
+        </div>
+
+        <div class="about">
+          <div class="about-copy reveal">
+            <p data-i18n-html="abt.p1">Moka Solutions Digital adalah perusahaan konsultan teknologi yang membantu
+              organisasi merapikan cara mereka mengelola data dan menghadirkannya lewat produk digital. Kami berangkat
+              dari latar belakang <strong>data engineering dan cloud</strong> — terbiasa merancang pipeline data,
+              mengatur arsitektur penyimpanan, dan menjaga sistem tetap stabil saat beban naik.</p>
+            <p data-i18n-html="abt.p2">Karena itu, setiap website, aplikasi KYC, sistem DLP, atau dashboard yang kami
+              bangun tidak berhenti pada tampilan. Kami memastikan aliran datanya jelas, hak aksesnya terkendali, dan
+              biaya infrastrukturnya masuk akal untuk jangka panjang.</p>
+            <p data-i18n-html="abt.p3">Tim kami memegang <strong>sertifikasi Google Cloud</strong> dan terbiasa bekerja
+              berdampingan dengan tim internal klien — dari perusahaan otomotif skala global sampai komunitas sosial
+              dengan sumber daya terbatas.</p>
+            <div class="stack">
+              <span class="tag">Cloud Infrastructure</span>
+              <span class="tag">Data Warehouse</span>
+              <span class="tag">Data Pipeline</span>
+              <span class="tag">PostgreSQL / PostGIS</span>
+              <span class="tag">Serverless</span>
+              <span class="tag">CI/CD</span>
+            </div>
+          </div>
+
+          <aside class="cert reveal">
+            <h3 data-i18n="cert.title">Keahlian Inti</h3>
+            <p data-i18n="cert.sub">Kompetensi yang kami bawa ke setiap proyek.</p>
+            <ul class="cert-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="5" />
+                  <path d="M8.5 12.5L7 22l5-2.5 5 2.5-1.5-9.5" />
+                </svg>
+                <div><span class="c-title" data-i18n="cert.1t">Sertifikasi Google Cloud</span><span class="c-sub"
+                    data-i18n="cert.1s">Perancangan dan pengelolaan workload di cloud, termasuk data warehouse dan
+                    layanan serverless.</span></div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="6" rx="8" ry="3" />
+                  <path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" />
+                </svg>
+                <div><span class="c-title">Data Engineering</span><span class="c-sub" data-i18n="cert.2s">Integrasi
+                    sumber data, pembersihan, dan penyiapan model data untuk pelaporan yang konsisten.</span></div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <path d="M7 11V7a5 5 0 0110 0v4" />
+                </svg>
+                <div><span class="c-title" data-i18n="cert.3t">Keamanan &amp; Kepatuhan Data</span><span class="c-sub"
+                    data-i18n="cert.3s">Penerapan kontrol akses, enkripsi, dan jejak audit pada aplikasi KYC maupun
+                    DLP.</span></div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 20V4M3 20h18" />
+                  <path d="M7 16V9M12 16V6M17 16v-4" />
+                </svg>
+                <div><span class="c-title" data-i18n="cert.4t">Visualisasi &amp; GIS</span><span class="c-sub"
+                    data-i18n="cert.4s">Dashboard operasional, analitik event, dan pemetaan berbasis lokasi untuk
+                    kebutuhan lapangan.</span></div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section layer-dark layer-experience" id="pengalaman">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="exp.eyebrow">Pengalaman</p>
+          <h2 data-i18n="exp.title">Klien yang telah bekerja sama dengan kami</h2>
+          <p data-i18n="exp.desc">Lingkup kerja bervariasi mengikuti kebutuhan masing-masing organisasi, dari website
+            korporat sampai sistem internal yang menyimpan data sensitif.</p>
+        </div>
+
+        <div class="exp reveal">
+          <div class="exp-row exp-head" aria-hidden="true">
+            <span data-i18n="exp.h1">Klien</span><span data-i18n="exp.h2">Sektor</span><span data-i18n="exp.h3">Lingkup
+              Kerja</span>
+          </div>
+          <div class="exp-row">
+            <span class="exp-client exp-client-brand">
+              <span class="exp-brand-chip">
+                <svg class="client-logo-byd" viewBox="0 0 1920 480" fill="currentColor" role="img" aria-label="BYD">
+                  <title>BYD</title>
+                  <path transform="matrix(17.307692,0,0,17.307692,60.000016,61.073857)"
+                    d="M 23.46,0.377 C 21.84,0.347 14.81,0.327 10.71,0.327 H 0 v 3.85 c 8.62,0 18.85,-0.02 23.33,0.05 0.8,0.01 1.59,0.09 2.22,0.65 0.59,0.52 0.79,1.34 0.53,2.05 -0.42,1.15 -1.59,1.43 -2.75,1.45 -1.78,0.03 -6.65,0.04 -10.29,0.04 -8.93,0.01 -5.06,0 -13.04,0 v 3.84 c 8.62,0 18.87,-0.02 23.33,0.05 1.39,0.02 2.86,0.5 2.86,2.06 0,1.56 -1.47,2.06 -2.86,2.08 -4.45,0.07 -14.71,0.05 -23.33,0.05 v 3.85 c 8.65,0 19.97,0.03 23.46,-0.05 1.84,-0.04 4.57,-0.51 6.15,-2.91 1.49,-2.25 1.13,-5.18 -0.83,-7.05 1.96,-1.88 2.32,-4.81 0.83,-7.05 -1.59,-2.4 -4.31,-2.86 -6.15,-2.91 z M 92.18,0.435 C 89.9,0.385 86.45,0.355 83.41,0.345 75.99,0.315 80.45,0.325 73.38,0.325 v 3.86 c 7.53,0 12.8,-0.06 18.61,0.1 1.71,0.05 3.54,0.23 5.19,1.37 1.56,1.08 2.49,2.81 2.49,4.67 0,1.86 -0.9,3.59 -2.46,4.68 -1.65,1.14 -3.48,1.32 -5.19,1.37 -5.81,0.16 -11.09,0.1 -18.61,0.1 l -0.03,3.86 c 7.57,0 13.01,0.03 18.8,-0.11 2.32,-0.05 5.17,-0.32 7.81,-2.21 2.5,-1.79 4.01,-4.6 4.01,-7.7 0,-3.1 -1.51,-5.91 -4.01,-7.7 v 0.03 C 97.36,0.755 94.5,0.485 92.18,0.435 Z M 39.61,6.267 c -0.01,-1.86 0,-4.06 0,-5.94 h -4.45 c 0,1.9 -0.04,5.76 0.04,7.63 0.15,3.62 1.33,4.75 5.03,4.88 2.57,0.09 4.6,0.06 8.15,0.05 v -3.88 c -2.84,0 -4,0 -6.1,-0.03 -2.02,-0.04 -2.66,-0.7 -2.67,-2.71 z m 16.46,2.74 z m 0.01,3.88 z m -0.02,0 z m -0.01,-3.88 z m 0.02,0 c 2.08,0 4.62,-0.01 5.58,-0.03 2.02,-0.04 2.66,-0.68 2.67,-2.64 h 0.03 v -6.01 h 4.44 v 5.84 c -0.01,0.68 -0.02,1.3 -0.04,1.79 -0.15,3.65 -1.34,4.76 -5.27,4.88 -1.28,0.05 -4.68,0.05 -7.4,0.05 h -0.53 v 7.46 H 50.32 V 9.007 Z" />
+                </svg>
+                <span class="sr-only">BYD</span>
+              </span>
+            </span>
+            <span class="exp-sector" data-i18n="exp.sec.auto">Otomotif</span>
+            <span class="exp-scope" data-i18n-html="exp.r1">Website Company Profile &amp; Google Ads
+              Optimization<span>Situs korporat responsif yang didukung optimalisasi Google Ads efektif sehingga
+                penjualan berjalan lancar.</span></span>
+          </div>
+          <div class="exp-row">
+            <span class="exp-client exp-client-brand">
+              <span class="exp-brand-chip">
+                <svg class="client-logo-toyota" viewBox="0 0 60 39" fill="currentColor" role="img"
+                  aria-label="Toyota logo">
+                  <title>Toyota</title>
+                  <path
+                    d="M 30 0.269531 C 13.585938 0.269531 0.277344 8.878906 0.277344 19.496094 C 0.277344 30.117188 13.585938 38.730469 30 38.730469 C 46.414062 38.730469 59.722656 30.121094 59.722656 19.496094 C 59.722656 8.871094 46.414062 0.269531 30 0.269531 Z M 30 30.476562 C 27.558594 30.476562 25.566406 25.667969 25.441406 19.617188 C 26.910156 19.746094 28.4375 19.816406 30 19.816406 C 31.5625 19.816406 33.089844 19.746094 34.558594 19.617188 C 34.433594 25.664062 32.441406 30.476562 30 30.476562 Z M 25.742188 14.8125 C 26.40625 10.535156 28.0625 7.5 30 7.5 C 31.9375 7.5 33.59375 10.535156 34.257812 14.8125 C 32.894531 14.933594 31.472656 15 30 15 C 28.527344 15 27.105469 14.933594 25.742188 14.8125 Z M 30 3.050781 C 26.8125 3.050781 24.09375 7.824219 23.089844 14.488281 C 17.046875 13.546875 12.828125 11.398438 12.828125 8.902344 C 12.828125 5.535156 20.515625 2.804688 30 2.804688 C 39.484375 2.804688 47.171875 5.535156 47.171875 8.902344 C 47.171875 11.398438 42.953125 13.546875 36.910156 14.488281 C 35.90625 7.824219 33.1875 3.050781 30 3.050781 Z M 4.539062 18.777344 C 4.539062 15.519531 5.792969 12.460938 7.976562 9.835938 C 7.953125 10.019531 7.9375 10.207031 7.9375 10.394531 C 7.9375 14.5 14.09375 18 22.683594 19.289062 C 22.675781 19.585938 22.675781 19.886719 22.675781 20.1875 C 22.675781 27.839844 24.820312 34.320312 27.785156 36.519531 C 14.757812 35.734375 4.539062 28.089844 4.539062 18.777344 Z M 32.214844 36.519531 C 35.179688 34.320312 37.324219 27.839844 37.324219 20.1875 C 37.324219 19.882812 37.320312 19.585938 37.316406 19.289062 C 45.902344 18 52.0625 14.503906 52.0625 10.394531 C 52.0625 10.207031 52.046875 10.019531 52.023438 9.835938 C 54.207031 12.46875 55.460938 15.519531 55.460938 18.777344 C 55.460938 28.089844 45.242188 35.734375 32.214844 36.519531 Z" />
+                </svg>
+                <span>TOYOTA</span>
+              </span>
+            </span>
+            <span class="exp-sector" data-i18n="exp.sec.auto">Otomotif</span>
+            <span class="exp-scope" data-i18n-html="exp.r2">Website Company Profile &amp; Google Ads
+              Optimization<span>Struktur konten sesuai standar merek dengan optimalisasi Google Ads yang mendorong
+                konversi penjualan lancar.</span></span>
+          </div>
+          <div class="exp-row">
+            <span class="exp-client">UMKM Consulting</span>
+            <span class="exp-sector" data-i18n="exp.sec.cons">Jasa Konsultan</span>
+            <span class="exp-scope" data-i18n-html="exp.r3">Aplikasi KYC<span>Verifikasi identitas digital untuk
+                mempercepat proses pendaftaran klien.</span></span>
+          </div>
+          <div class="exp-row">
+            <span class="exp-client" data-i18n="clients.school">Sekolah Swasta</span>
+            <span class="exp-sector" data-i18n="exp.sec.edu">Pendidikan</span>
+            <span class="exp-scope" data-i18n-html="exp.r4">Aplikasi DLP<span>Proteksi data siswa dan dokumen internal
+                dari risiko kebocoran.</span></span>
+          </div>
+          <div class="exp-row">
+            <span class="exp-client" data-i18n="clients.retail">Retail Stores</span>
+            <span class="exp-sector" data-i18n="exp.sec.retail">Retail</span>
+            <span class="exp-scope" data-i18n-html="exp.r5">Kustomisasi Dashboard Operasional<span>Pemantauan performa
+                toko dan metrik harian dalam satu tampilan.</span></span>
+          </div>
+          <div class="exp-row">
+            <span class="exp-client">Community Charity</span>
+            <span class="exp-sector" data-i18n="exp.sec.social">Organisasi Sosial</span>
+            <span class="exp-scope" data-i18n-html="exp.r6">Aplikasi Event Analytics &amp; GIS<span>Analitik kegiatan
+                dan pemetaan sebaran penerima manfaat berbasis lokasi.</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section layer-dark layer-why" id="keunggulan">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="why.eyebrow">Kenapa Memilih Kami</p>
+          <h2 data-i18n="why.title">Alasan klien mempercayakan sistemnya kepada kami</h2>
+        </div>
+
+        <div class="why">
+          <div class="why-item reveal">
+            <span class="num">01</span>
+            <div>
+              <h3 data-i18n="why.1t">Solusi berbasis data</h3>
+              <p data-i18n="why.1d">Keputusan desain dan fitur kami dasarkan pada data yang Anda miliki, bukan asumsi.
+                Setiap sistem dilengkapi cara mengukur apakah ia benar-benar bekerja.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <span class="num">02</span>
+            <div>
+              <h3 data-i18n="why.2t">Teknologi cloud terkini</h3>
+              <p data-i18n="why.2d">Arsitektur cloud yang skalabel dan hemat biaya, sehingga sistem tetap stabil saat
+                trafik dan volume data bertambah tanpa harus membangun ulang dari nol.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <span class="num">03</span>
+            <div>
+              <h3 data-i18n="why.3t">Keamanan data sejak awal</h3>
+              <p data-i18n="why.3d">Enkripsi, kontrol akses berjenjang, dan jejak audit kami rancang dari tahap awal —
+                pengalaman kami membangun KYC dan DLP membuat standar ini jadi kebiasaan.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <span class="num">04</span>
+            <div>
+              <h3 data-i18n="why.4t">Custom sesuai kebutuhan</h3>
+              <p data-i18n="why.4d">Tidak ada template yang dipaksakan. Kami menyesuaikan alur kerja, integrasi, dan
+                tampilan dengan proses yang sudah berjalan di organisasi Anda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section layer-dark layer-contact" id="kontak">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="ct.eyebrow">Kontak</p>
+          <h2 data-i18n="ct.title">Ceritakan kebutuhan Anda</h2>
+          <p data-i18n="ct.desc">Sesi konsultasi awal tidak dipungut biaya. Kami bantu petakan kebutuhan dan perkiraan
+            lingkup kerjanya terlebih dahulu.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <ul class="contact-info">
+              <li><span class="k" data-i18n="ct.k.email">Email</span><a class="v"
+                  href="mailto:mokasolutiondigital@gmail.com">mokasolutiondigital@gmail.com</a></li>
+              <li>
+                <span class="k" data-i18n="ct.k.phone">Telepon / WhatsApp</span>
+                <a class="v contact-wa-link"
+                  href="https://wa.me/6285891218000?text=Halo%20Moka%20Solutions%20Digital%2C%20saya%20ingin%20berkonsultasi."
+                  target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.94 11.94 0 005.83 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.21-3.52-8.41zM12.07 21.84h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.7.97.99-3.6-.23-.37a9.85 9.85 0 01-1.51-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 012.9 7c0 5.45-4.44 9.86-9.94 9.86zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z" />
+                  </svg>
+                  0858-9121-8000
+                </a>
+              </li>
+              <li><span class="k" data-i18n="ct.k.hours">Jam Operasional</span><span class="v"
+                  data-i18n="ct.v.hours">Senin – Jumat, 09.00 – 18.00 WIB</span></li>
+              <li><span class="k" data-i18n="ct.k.loc">Lokasi</span><span class="v" data-i18n="ct.v.loc">Jakarta,
+                  Indonesia</span></li>
+              <li>
+                <span class="k">LinkedIn</span>
+                <a class="v contact-li-link" href="https://www.linkedin.com/company/moka-solution-digital/" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  moka-solution-digital
+                </a>
+              </li>
+            </ul>
+            <p class="contact-note" data-i18n="ct.note">Balasan pertama biasanya kami kirim dalam 1×24 jam kerja.</p>
+          </div>
+
+          <form id="contactForm" class="reveal" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nama" data-i18n="f.name">Nama</label>
+                <input id="nama" name="nama" type="text" data-i18n-ph="f.name.ph" placeholder="Nama lengkap" required>
+              </div>
+              <div class="field">
+                <label for="perusahaan" data-i18n="f.company">Perusahaan</label>
+                <input id="perusahaan" name="perusahaan" type="text" data-i18n-ph="f.company.ph"
+                  placeholder="Nama perusahaan">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="email" data-i18n="f.email">Email</label>
+                <input id="email" name="email" type="email" data-i18n-ph="f.email.ph" placeholder="nama@perusahaan.com"
+                  required>
+              </div>
+              <div class="field">
+                <label for="telepon" data-i18n="f.phone">Telepon</label>
+                <input id="telepon" name="telepon" type="tel" placeholder="08xx xxxx xxxx">
+              </div>
+            </div>
+            <div class="field">
+              <label for="layanan" data-i18n="f.service">Layanan yang diminati</label>
+              <select id="layanan" name="layanan">
+                <option data-i18n="svc1.title">Pengembangan Website</option>
+                <option data-i18n="svc5.title">Google Ads Optimization</option>
+                <option data-i18n="svc2.title">Aplikasi KYC</option>
+                <option data-i18n="svc3.title">Aplikasi DLP</option>
+                <option data-i18n="f.opt4">Dashboard Analytics (Event &amp; GIS)</option>
+                <option data-i18n="f.opt5">Belum yakin / lainnya</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="pesan" data-i18n="f.message">Kebutuhan Anda</label>
+              <textarea id="pesan" name="pesan" data-i18n-ph="f.message.ph"
+                placeholder="Ceritakan singkat masalah atau target yang ingin dicapai." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit" data-i18n="f.submit">Kirim Pesan</button>
+              <a class="btn btn-wa" id="waDirectBtn"
+                href="https://wa.me/6285891218000?text=Halo%20Moka%20Solutions%20Digital%2C%20saya%20ingin%20berkonsultasi."
+                target="_blank" rel="noopener noreferrer" data-i18n="f.wa">Chat WhatsApp</a>
+            </div>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top">
+        <img class="mark" src="assets/favicon.svg" alt="Moka Solutions Digital" width="38" height="38">
+        <span class="brand-text">
+          <span>Moka Solutions Digital</span>
+          <span class="brand-sub">Your Trusted Partner for Digital Growth</span>
+        </span>
+      </a>
+      <nav class="footer-links" data-i18n-label="footer.aria" aria-label="Navigasi footer">
+        <a href="#layanan" data-i18n="nav.services">Layanan</a>
+        <a href="#tentang" data-i18n="nav.about">Tentang Kami</a>
+        <a href="#pengalaman" data-i18n="nav.experience">Pengalaman</a>
+        <a href="#keunggulan" data-i18n="nav.why">Keunggulan</a>
+        <a href="#kontak" data-i18n="footer.contact">Kontak</a>
+        <a href="https://www.linkedin.com/company/moka-solution-digital/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Moka Solutions Digital">LinkedIn</a>
+      </nav>
+      <span>&copy; <span id="year">2026</span> Moka Solutions Digital. <span data-i18n="footer.rights">Seluruh hak cipta
+          dilindungi.</span></span>
+    </div>
+  </footer>
+
+  <a class="wa-float"
+    href="https://wa.me/6285891218000?text=Halo%20Moka%20Solutions%20Digital%2C%20saya%20ingin%20berkonsultasi."
+    target="_blank" rel="noopener noreferrer" aria-label="Chat langsung lewat WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.94 11.94 0 005.83 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.21-3.52-8.41zM12.07 21.84h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.7.97.99-3.6-.23-.37a9.85 9.85 0 01-1.51-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 012.9 7c0 5.45-4.44 9.86-9.94 9.86zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z" />
+    </svg>
+  </a>
+
+  <script>
+    var I18N = {
+      id: {
+        'lang.label': 'Pilih bahasa',
+        'nav.menu': 'Buka menu navigasi',
+        'nav.services': 'Layanan',
+        'nav.about': 'Tentang Kami',
+        'nav.experience': 'Pengalaman',
+        'nav.why': 'Keunggulan',
+        'nav.cta': 'Konsultasi Gratis',
+
+        'hero.eyebrow': 'Konsultan Teknologi & Data',
+        'hero.title': 'Teknologi yang rapi,<br>data yang bisa <em>dipercaya</em>.',
+        'hero.lede': 'Moka Solutions Digital membangun website, optimalisasi Google Ads, aplikasi verifikasi identitas (KYC), sistem proteksi data (DLP), dan dashboard analytics custom — dirancang oleh tim yang terbiasa menangani sistem produksi.',
+        'hero.cta1': 'Konsultasi Gratis',
+        'hero.cta2': 'Lihat Layanan',
+
+        'panel.aria': 'Ringkasan rekam jejak',
+        'panel.title': 'Rekam Jejak Singkat',
+        'panel.sub': 'Otomotif · Pendidikan · Retail · Sosial',
+        'panel.k1': 'Klien yang telah dilayani',
+        'panel.k2': 'Lini layanan utama',
+        'panel.k3': 'Sektor industri yang ditangani',
+        'panel.k4': 'Model pengerjaan',
+        'panel.v4': 'Custom',
+
+        'clients.aria': 'Klien dan mitra',
+        'clients.label': 'Dipercaya oleh',
+        'clients.school': 'Sekolah Swasta',
+        'clients.retail': 'Retail Stores',
+
+        'svc.eyebrow': 'Layanan',
+        'svc.title': 'Lima lini layanan, satu standar pengerjaan',
+        'svc.desc': 'Setiap proyek kami tangani end-to-end: dari perumusan kebutuhan, arsitektur sistem, pengembangan, hingga serah terima dan pendampingan tim internal Anda.',
+        'svc1.title': 'Pengembangan Website',
+        'svc1.desc': 'Company profile, landing page, hingga web app custom. Dibangun responsif, cepat diakses, ramah SEO, dan mudah dikelola tim Anda sendiri.',
+        'svc2.title': 'Aplikasi KYC',
+        'svc2.desc': 'Solusi verifikasi identitas digital: pemeriksaan dokumen, pencocokan wajah, dan alur onboarding nasabah yang terekam rapi untuk kebutuhan audit.',
+        'svc2.t1': 'Verifikasi Identitas',
+        'svc3.title': 'Aplikasi DLP',
+        'svc3.desc': 'Data Loss Prevention untuk mencegah kebocoran informasi sensitif: klasifikasi data, kontrol akses, pemantauan aktivitas, dan notifikasi dini.',
+        'svc3.t1': 'Klasifikasi Data',
+        'svc3.t2': 'Kontrol Akses',
+        'svc4.title': 'Dashboard Analytics',
+        'svc4.desc': 'Kustomisasi dashboard untuk Event Analytics dan GIS: visualisasi peta, metrik operasional, dan laporan yang siap dipakai untuk mengambil keputusan.',
+        'svc4.t2': 'GIS & Peta',
+        'svc5.title': 'Google Ads Optimization',
+        'svc5.desc': 'Optimalisasi kampanye Google Ads berbasis data konversi untuk meningkatkan penjualan secara efektif — terbukti mendukung performa penjualan website klien otomotif seperti BYD dan Toyota.',
+        'svc5.t2': 'Pelacakan Konversi',
+
+        'abt.eyebrow': 'Tentang Kami',
+        'abt.title': 'Tim data engineering & cloud, bukan sekadar pembuat tampilan',
+        'abt.p1': 'Moka Solutions Digital adalah perusahaan konsultan teknologi yang membantu organisasi merapikan cara mereka mengelola data dan menghadirkannya lewat produk digital. Kami berangkat dari latar belakang <strong>data engineering dan cloud</strong> — terbiasa merancang pipeline data, mengatur arsitektur penyimpanan, dan menjaga sistem tetap stabil saat beban naik.',
+        'abt.p2': 'Karena itu, setiap website, aplikasi KYC, sistem DLP, atau dashboard yang kami bangun tidak berhenti pada tampilan. Kami memastikan aliran datanya jelas, hak aksesnya terkendali, dan biaya infrastrukturnya masuk akal untuk jangka panjang.',
+        'abt.p3': 'Tim kami memegang <strong>sertifikasi Google Cloud</strong> dan terbiasa bekerja berdampingan dengan tim internal klien — dari perusahaan otomotif skala global sampai komunitas sosial dengan sumber daya terbatas.',
+
+        'cert.title': 'Keahlian Inti',
+        'cert.sub': 'Kompetensi yang kami bawa ke setiap proyek.',
+        'cert.1t': 'Sertifikasi Google Cloud',
+        'cert.1s': 'Perancangan dan pengelolaan workload di cloud, termasuk data warehouse dan layanan serverless.',
+        'cert.2s': 'Integrasi sumber data, pembersihan, dan penyiapan model data untuk pelaporan yang konsisten.',
+        'cert.3t': 'Keamanan & Kepatuhan Data',
+        'cert.3s': 'Penerapan kontrol akses, enkripsi, dan jejak audit pada aplikasi KYC maupun DLP.',
+        'cert.4t': 'Visualisasi & GIS',
+        'cert.4s': 'Dashboard operasional, analitik event, dan pemetaan berbasis lokasi untuk kebutuhan lapangan.',
+
+        'exp.eyebrow': 'Pengalaman',
+        'exp.title': 'Klien yang telah bekerja sama dengan kami',
+        'exp.desc': 'Lingkup kerja bervariasi mengikuti kebutuhan masing-masing organisasi, dari website korporat sampai sistem internal yang menyimpan data sensitif.',
+        'exp.h1': 'Klien', 'exp.h2': 'Sektor', 'exp.h3': 'Lingkup Kerja',
+        'exp.sec.auto': 'Otomotif',
+        'exp.sec.cons': 'Jasa Konsultan',
+        'exp.sec.edu': 'Pendidikan',
+        'exp.sec.retail': 'Retail',
+        'exp.sec.social': 'Organisasi Sosial',
+        'exp.r1': 'Website Company Profile &amp; Google Ads Optimization<span>Situs korporat responsif yang didukung optimalisasi Google Ads efektif sehingga penjualan berjalan lancar.</span>',
+        'exp.r2': 'Website Company Profile &amp; Google Ads Optimization<span>Struktur konten sesuai standar merek dengan optimalisasi Google Ads yang mendorong konversi penjualan lancar.</span>',
+        'exp.r3': 'Aplikasi KYC<span>Verifikasi identitas digital untuk mempercepat proses pendaftaran klien.</span>',
+        'exp.r4': 'Aplikasi DLP<span>Proteksi data siswa dan dokumen internal dari risiko kebocoran.</span>',
+        'exp.r5': 'Kustomisasi Dashboard Operasional<span>Pemantauan performa toko dan metrik harian dalam satu tampilan.</span>',
+        'exp.r6': 'Aplikasi Event Analytics &amp; GIS<span>Analitik kegiatan dan pemetaan sebaran penerima manfaat berbasis lokasi.</span>',
+
+        'why.eyebrow': 'Kenapa Memilih Kami',
+        'why.title': 'Alasan klien mempercayakan sistemnya kepada kami',
+        'why.1t': 'Solusi berbasis data',
+        'why.1d': 'Keputusan desain dan fitur kami dasarkan pada data yang Anda miliki, bukan asumsi. Setiap sistem dilengkapi cara mengukur apakah ia benar-benar bekerja.',
+        'why.2t': 'Teknologi cloud terkini',
+        'why.2d': 'Arsitektur cloud yang skalabel dan hemat biaya, sehingga sistem tetap stabil saat trafik dan volume data bertambah tanpa harus membangun ulang dari nol.',
+        'why.3t': 'Keamanan data sejak awal',
+        'why.3d': 'Enkripsi, kontrol akses berjenjang, dan jejak audit kami rancang dari tahap awal — pengalaman kami membangun KYC dan DLP membuat standar ini jadi kebiasaan.',
+        'why.4t': 'Custom sesuai kebutuhan',
+        'why.4d': 'Tidak ada template yang dipaksakan. Kami menyesuaikan alur kerja, integrasi, dan tampilan dengan proses yang sudah berjalan di organisasi Anda.',
+
+        'ct.eyebrow': 'Kontak',
+        'ct.title': 'Ceritakan kebutuhan Anda',
+        'ct.desc': 'Sesi konsultasi awal tidak dipungut biaya. Kami bantu petakan kebutuhan dan perkiraan lingkup kerjanya terlebih dahulu.',
+        'ct.k.email': 'Email',
+        'ct.k.phone': 'Telepon / WhatsApp',
+        'ct.k.hours': 'Jam Operasional',
+        'ct.v.hours': 'Senin – Jumat, 09.00 – 18.00 WIB',
+        'ct.k.loc': 'Lokasi',
+        'ct.v.loc': 'Jakarta, Indonesia',
+        'ct.note': 'Balasan pertama biasanya kami kirim dalam 1×24 jam kerja.',
+
+        'f.name': 'Nama', 'f.name.ph': 'Nama lengkap',
+        'f.company': 'Perusahaan', 'f.company.ph': 'Nama perusahaan',
+        'f.email': 'Email', 'f.email.ph': 'nama@perusahaan.com',
+        'f.phone': 'Telepon',
+        'f.service': 'Layanan yang diminati',
+        'f.opt4': 'Dashboard Analytics (Event & GIS)',
+        'f.opt5': 'Belum yakin / lainnya',
+        'f.message': 'Kebutuhan Anda',
+        'f.message.ph': 'Ceritakan singkat masalah atau target yang ingin dicapai.',
+        'f.submit': 'Kirim Pesan',
+        'f.sending': 'Mengirim...',
+        'f.wa': 'Chat WhatsApp',
+        'f.error': 'Mohon lengkapi nama, email, dan kebutuhan Anda sebelum mengirim.',
+        'f.emailInvalid': 'Format email tidak valid. Mohon periksa kembali.',
+        'f.serverError': 'Gagal mengirim pesan ke server. Silakan coba lagi atau hubungi lewat WhatsApp.',
+        'f.ok': 'Pesan Anda berhasil dikirim dan tercatat. Tim kami akan membalas dalam 1×24 jam kerja.',
+        'f.subject': 'Permintaan Konsultasi',
+        'f.l.name': 'Nama', 'f.l.company': 'Perusahaan', 'f.l.email': 'Email',
+        'f.l.phone': 'Telepon', 'f.l.service': 'Layanan', 'f.l.need': 'Kebutuhan:',
+
+        'footer.aria': 'Navigasi footer',
+        'footer.contact': 'Kontak',
+        'footer.rights': 'Seluruh hak cipta dilindungi.'
+      },
+
+      en: {
+        'lang.label': 'Choose language',
+        'nav.menu': 'Open navigation menu',
+        'nav.services': 'Services',
+        'nav.about': 'About Us',
+        'nav.experience': 'Experience',
+        'nav.why': 'Why Us',
+        'nav.cta': 'Free Consultation',
+
+        'hero.eyebrow': 'Technology & Data Consultancy',
+        'hero.title': 'Systems built right,<br>data you can <em>trust</em>.',
+        'hero.lede': 'Moka Solutions Digital builds websites, Google Ads optimization, identity verification (KYC) apps, data loss prevention (DLP) systems, and custom analytics dashboards — designed by a team used to running systems in production.',
+        'hero.cta1': 'Free Consultation',
+        'hero.cta2': 'See Services',
+
+        'panel.aria': 'Track record summary',
+        'panel.title': 'Track Record at a Glance',
+        'panel.sub': 'Automotive · Education · Retail · Social',
+        'panel.k1': 'Clients served',
+        'panel.k2': 'Core service lines',
+        'panel.k3': 'Industries covered',
+        'panel.k4': 'Delivery model',
+        'panel.v4': 'Custom',
+
+        'clients.aria': 'Clients and partners',
+        'clients.label': 'Trusted by',
+        'clients.school': 'Private Schools',
+        'clients.retail': 'Retail Stores',
+
+        'svc.eyebrow': 'Services',
+        'svc.title': 'Five service lines, one standard of delivery',
+        'svc.desc': 'We handle every project end to end: from mapping requirements and system architecture to development, handover, and coaching your internal team.',
+        'svc1.title': 'Web Development',
+        'svc1.desc': 'Company profiles, landing pages, and custom web apps. Built responsive, fast to load, SEO-friendly, and easy for your own team to maintain.',
+        'svc2.title': 'KYC Application',
+        'svc2.desc': 'Digital identity verification: document checks, face matching, and a customer onboarding flow recorded cleanly for audit purposes.',
+        'svc2.t1': 'Identity Verification',
+        'svc3.title': 'DLP Application',
+        'svc3.desc': 'Data Loss Prevention to stop sensitive information from leaking: data classification, access control, activity monitoring, and early alerts.',
+        'svc3.t1': 'Data Classification',
+        'svc3.t2': 'Access Control',
+        'svc4.title': 'Analytics Dashboard',
+        'svc4.desc': 'Custom dashboards for Event Analytics and GIS: map visualisations, operational metrics, and reports ready to support decisions.',
+        'svc4.t2': 'GIS & Maps',
+        'svc5.title': 'Google Ads Optimization',
+        'svc5.desc': 'Conversion-driven Google Ads campaign optimization that effectively lifts sales — proven to support smooth sales performance for automotive websites such as BYD and Toyota.',
+        'svc5.t2': 'Conversion Tracking',
+
+        'abt.eyebrow': 'About Us',
+        'abt.title': 'A data engineering & cloud team, not just interface builders',
+        'abt.p1': 'Moka Solutions Digital is a technology consultancy that helps organisations put their data in order and bring it to life through digital products. We come from a <strong>data engineering and cloud</strong> background — used to designing data pipelines, shaping storage architecture, and keeping systems stable as load grows.',
+        'abt.p2': 'That is why every website, KYC application, DLP system, or dashboard we build does not stop at the surface. We make sure the data flows are clear, access rights are controlled, and infrastructure costs stay sensible over the long run.',
+        'abt.p3': 'Our team holds <strong>Google Cloud certification</strong> and is used to working side by side with clients’ internal teams — from global automotive companies to social communities with limited resources.',
+
+        'cert.title': 'Core Expertise',
+        'cert.sub': 'The competencies we bring to every project.',
+        'cert.1t': 'Google Cloud Certification',
+        'cert.1s': 'Designing and operating cloud workloads, including data warehouses and serverless services.',
+        'cert.2s': 'Source integration, cleaning, and data modelling that keeps reporting consistent.',
+        'cert.3t': 'Data Security & Compliance',
+        'cert.3s': 'Access control, encryption, and audit trails applied across KYC and DLP applications.',
+        'cert.4t': 'Visualisation & GIS',
+        'cert.4s': 'Operational dashboards, event analytics, and location-based mapping for field needs.',
+
+        'exp.eyebrow': 'Experience',
+        'exp.title': 'Clients we have worked with',
+        'exp.desc': 'Scope varies with each organisation, from corporate websites to internal systems that hold sensitive data.',
+        'exp.h1': 'Client', 'exp.h2': 'Sector', 'exp.h3': 'Scope of Work',
+        'exp.sec.auto': 'Automotive',
+        'exp.sec.cons': 'Consulting Services',
+        'exp.sec.edu': 'Education',
+        'exp.sec.retail': 'Retail',
+        'exp.sec.social': 'Social Organisation',
+        'exp.r1': 'Company Profile Website &amp; Google Ads Optimization<span>A responsive corporate site backed by effective Google Ads optimization driving smooth sales.</span>',
+        'exp.r2': 'Company Profile Website &amp; Google Ads Optimization<span>Brand-aligned content paired with Google Ads optimization that keeps sales conversions flowing smoothly.</span>',
+        'exp.r3': 'KYC Application<span>Digital identity verification to speed up client registration.</span>',
+        'exp.r4': 'DLP Application<span>Protecting student data and internal documents from leak risk.</span>',
+        'exp.r5': 'Custom Operational Dashboard<span>Store performance and daily metrics in a single view.</span>',
+        'exp.r6': 'Event Analytics &amp; GIS Application<span>Activity analytics and location mapping of beneficiary distribution.</span>',
+
+        'why.eyebrow': 'Why Choose Us',
+        'why.title': 'Why clients trust us with their systems',
+        'why.1t': 'Data-driven solutions',
+        'why.1d': 'Design and feature decisions rest on the data you already have, not assumptions. Every system ships with a way to measure whether it actually works.',
+        'why.2t': 'Current cloud technology',
+        'why.2d': 'Scalable, cost-aware cloud architecture, so the system stays stable as traffic and data volume grow — without a rebuild from scratch.',
+        'why.3t': 'Security from day one',
+        'why.3d': 'Encryption, tiered access control, and audit trails are designed in from the start — building KYC and DLP systems made this standard a habit.',
+        'why.4t': 'Custom to your needs',
+        'why.4d': 'No template is forced on you. We adapt workflows, integrations, and interfaces to the processes already running in your organisation.',
+
+        'ct.eyebrow': 'Contact',
+        'ct.title': 'Tell us what you need',
+        'ct.desc': 'The first consultation is free. We help map out your needs and an initial estimate of scope before anything else.',
+        'ct.k.email': 'Email',
+        'ct.k.phone': 'Phone / WhatsApp',
+        'ct.k.hours': 'Office Hours',
+        'ct.v.hours': 'Monday – Friday, 09.00 – 18.00 WIB',
+        'ct.k.loc': 'Location',
+        'ct.v.loc': 'Jakarta, Indonesia',
+        'ct.note': 'We usually send a first reply within one business day.',
+
+        'f.name': 'Name', 'f.name.ph': 'Full name',
+        'f.company': 'Company', 'f.company.ph': 'Company name',
+        'f.email': 'Email', 'f.email.ph': 'name@company.com',
+        'f.phone': 'Phone',
+        'f.service': 'Service of interest',
+        'f.opt4': 'Analytics Dashboard (Event & GIS)',
+        'f.opt5': 'Not sure yet / other',
+        'f.message': 'What you need',
+        'f.message.ph': 'Briefly describe the problem or the target you want to reach.',
+        'f.submit': 'Send Message',
+        'f.sending': 'Sending...',
+        'f.wa': 'Chat on WhatsApp',
+        'f.error': 'Please fill in your name, email, and what you need before sending.',
+        'f.emailInvalid': 'Please enter a valid email address.',
+        'f.serverError': 'Unable to send message to the server. Please try again or reach us on WhatsApp.',
+        'f.ok': 'Your message has been sent and recorded. Our team will reply within one business day.',
+        'f.subject': 'Consultation Request',
+        'f.l.name': 'Name', 'f.l.company': 'Company', 'f.l.email': 'Email',
+        'f.l.phone': 'Phone', 'f.l.service': 'Service', 'f.l.need': 'Needs:',
+
+        'footer.aria': 'Footer navigation',
+        'footer.contact': 'Contact',
+        'footer.rights': 'All rights reserved.'
+      }
+    };
+
+    var lang = 'id';
+
+    function t(key) {
+      var dict = I18N[lang] || I18N.id;
+      return dict[key] != null ? dict[key] : (I18N.id[key] != null ? I18N.id[key] : key);
+    }
+
+    function applyLang(next) {
+      lang = I18N[next] ? next : 'id';
+      document.documentElement.lang = lang === 'en' ? 'en' : 'id';
+
+      var i, el, nodes;
+      nodes = document.querySelectorAll('[data-i18n]');
+      for (i = 0; i < nodes.length; i++) { el = nodes[i]; el.textContent = t(el.getAttribute('data-i18n')); }
+
+      nodes = document.querySelectorAll('[data-i18n-html]');
+      for (i = 0; i < nodes.length; i++) { el = nodes[i]; el.innerHTML = t(el.getAttribute('data-i18n-html')); }
+
+      nodes = document.querySelectorAll('[data-i18n-ph]');
+      for (i = 0; i < nodes.length; i++) { el = nodes[i]; el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph'))); }
+
+      nodes = document.querySelectorAll('[data-i18n-label]');
+      for (i = 0; i < nodes.length; i++) { el = nodes[i]; el.setAttribute('aria-label', t(el.getAttribute('data-i18n-label'))); }
+
+      var buttons = document.querySelectorAll('#langSwitch button');
+      for (i = 0; i < buttons.length; i++) {
+        buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-lang') === lang));
+      }
+
+      try { localStorage.setItem('moka-lang', lang); } catch (e) { /* storage unavailable */ }
+    }
+
+    (function initLang() {
+      var saved = null;
+      try { saved = localStorage.getItem('moka-lang'); } catch (e) { /* storage unavailable */ }
+      applyLang(saved || 'id');
+
+      document.getElementById('langSwitch').addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-lang]');
+        if (b) applyLang(b.getAttribute('data-lang'));
+      });
+    })();
+
+    (function initNavAndForm() {
+      var btn = document.getElementById('menuBtn');
+      var nav = document.getElementById('primaryNav');
+      var mq = window.matchMedia('(max-width: 1040px)');
+
+      function applyViewport() {
+        if (mq.matches) {
+          nav.hidden = true;
+          btn.setAttribute('aria-expanded', 'false');
+        } else {
+          nav.hidden = false;
+        }
+      }
+      applyViewport();
+      mq.addEventListener('change', applyViewport);
+
+      btn.addEventListener('click', function () {
+        var open = nav.hidden;
+        nav.hidden = !open;
+        btn.setAttribute('aria-expanded', String(open));
+      });
+
+      nav.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A' && mq.matches) {
+          nav.hidden = true;
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      var form = document.getElementById('contactForm');
+      var status = document.getElementById('formStatus');
+      var waDirectBtn = document.getElementById('waDirectBtn');
+      var submitBtn = form.querySelector('button[type="submit"]');
+
+      if (waDirectBtn) {
+        waDirectBtn.addEventListener('click', function () {
+          var data = new FormData(form);
+          var nama = (data.get('nama') || '').trim();
+          var perusahaan = (data.get('perusahaan') || '').trim();
+          var layanan = (data.get('layanan') || '').trim();
+          var pesan = (data.get('pesan') || '').trim();
+
+          var msg = 'Halo Moka Solutions Digital, saya ingin berkonsultasi.';
+          if (nama || pesan) {
+            var lines = ['Halo Moka Solutions Digital, saya ingin berkonsultasi.'];
+            if (nama) lines.push(t('f.l.name') + ': ' + nama);
+            if (perusahaan) lines.push(t('f.l.company') + ': ' + perusahaan);
+            if (layanan) lines.push(t('f.l.service') + ': ' + layanan);
+            if (pesan) lines.push(t('f.l.need') + ' ' + pesan);
+            msg = lines.join('\n');
+          }
+          waDirectBtn.href = 'https://wa.me/6285891218000?text=' + encodeURIComponent(msg);
+        });
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var data = new FormData(form);
+        var nama = (data.get('nama') || '').trim();
+        var perusahaan = (data.get('perusahaan') || '').trim();
+        var email = (data.get('email') || '').trim();
+        var telepon = (data.get('telepon') || '').trim();
+        var layanan = (data.get('layanan') || '').trim();
+        var pesan = (data.get('pesan') || '').trim();
+
+        if (!nama || !email || !pesan) {
+          status.dataset.state = 'error';
+          status.textContent = t('f.error');
+          return;
+        }
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          status.dataset.state = 'error';
+          status.textContent = t('f.emailInvalid');
+          return;
+        }
+
+        if (window.location.protocol === 'file:') {
+          var mailBody = [
+            t('f.l.name') + ': ' + nama,
+            t('f.l.company') + ': ' + (perusahaan || '-'),
+            t('f.l.email') + ': ' + email,
+            t('f.l.phone') + ': ' + (telepon || '-'),
+            t('f.l.service') + ': ' + layanan,
+            '',
+            t('f.l.need'),
+            pesan
+          ].join('\n');
+          var mailHref = 'mailto:kharismadinahijram@gmail.com'
+            + '?subject=' + encodeURIComponent(t('f.subject') + ' - ' + nama)
+            + '&body=' + encodeURIComponent(mailBody);
+          status.dataset.state = 'ok';
+          status.textContent = t('f.ok');
+          window.location.href = mailHref;
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = t('f.sending');
+        status.dataset.state = '';
+        status.textContent = '';
+
+        fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: nama,
+            company: perusahaan,
+            email: email,
+            phone: telepon,
+            service: layanan,
+            message: pesan
+          })
+        })
+          .then(function (res) {
+            return res.json().then(function (body) {
+              return { ok: res.ok, body: body };
+            });
+          })
+          .then(function (result) {
+            if (!result.ok || !result.body.ok) {
+              status.dataset.state = 'error';
+              status.textContent = result.body.error || t('f.serverError');
+              return;
+            }
+            status.dataset.state = 'ok';
+            status.textContent = t('f.ok') + ' (Ref: ' + result.body.id + ')';
+            form.reset();
+          })
+          .catch(function () {
+            status.dataset.state = 'error';
+            status.textContent = t('f.serverError');
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = t('f.submit');
+          });
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+
+    (function initReveal() {
+      var items = document.querySelectorAll('.reveal');
+      if (!items.length) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof IntersectionObserver === 'undefined') {
+        for (var i = 0; i < items.length; i++) items[i].classList.add('is-visible');
+        return;
+      }
+
+      var observer = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            entries[i].target.classList.add('is-visible');
+            observer.unobserve(entries[i].target);
+          }
+        }
+      }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+      for (var j = 0; j < items.length; j++) observer.observe(items[j]);
+    })();
+
+    (function initHeroCanvas() {
+      var canvas = document.getElementById('heroCanvas');
+      if (!canvas || !canvas.getContext) return;
+
+      var ctx = canvas.getContext('2d');
+      var hero = canvas.parentElement;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      var W = 0, H = 0, dpr = 1;
+      var nodes = [], packets = [], raf = null, last = 0;
+      var LINK_DIST = 175;
+      var INK = '20,63,117';
+      var ACCENT = '#256EC2';
+
+      function rand(min, max) { return min + Math.random() * (max - min); }
+
+      function newPacket() {
+        var a = Math.floor(rand(0, nodes.length));
+        var b = Math.floor(rand(0, nodes.length));
+        if (b === a) b = (a + 1) % nodes.length;
+        return { a: a, b: b, t: Math.random(), speed: rand(0.14, 0.34) };
+      }
+
+      function seed() {
+        var count = Math.max(14, Math.min(48, Math.round((W * H) / 21000)));
+        nodes = [];
+        for (var i = 0; i < count; i++) {
+          nodes.push({ x: rand(0, W), y: rand(0, H), vx: rand(-9, 9), vy: rand(-9, 9), r: rand(1.4, 3.0) });
+        }
+        packets = [];
+        var pCount = Math.max(3, Math.min(8, Math.round(count / 6)));
+        for (var j = 0; j < pCount; j++) packets.push(newPacket());
+      }
+
+      function resize() {
+        var rect = hero.getBoundingClientRect();
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W = Math.max(1, Math.round(rect.width));
+        H = Math.max(1, Math.round(rect.height));
+        canvas.width = Math.round(W * dpr);
+        canvas.height = Math.round(H * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        seed();
+        draw();
+      }
+
+      function step(dt) {
+        var i;
+        for (i = 0; i < nodes.length; i++) {
+          var n = nodes[i];
+          n.x += n.vx * dt;
+          n.y += n.vy * dt;
+          if (n.x < 0) { n.x = 0; n.vx *= -1; }
+          if (n.x > W) { n.x = W; n.vx *= -1; }
+          if (n.y < 0) { n.y = 0; n.vy *= -1; }
+          if (n.y > H) { n.y = H; n.vy *= -1; }
+        }
+        for (i = 0; i < packets.length; i++) {
+          packets[i].t += packets[i].speed * dt;
+          if (packets[i].t >= 1) packets[i] = newPacket();
+        }
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+
+        for (var i = 0; i < nodes.length; i++) {
+          for (var j = i + 1; j < nodes.length; j++) {
+            var dx = nodes[i].x - nodes[j].x;
+            var dy = nodes[i].y - nodes[j].y;
+            var d = Math.sqrt(dx * dx + dy * dy);
+            if (d < LINK_DIST) {
+              ctx.strokeStyle = 'rgba(' + INK + ',' + (0.18 * (1 - d / LINK_DIST)).toFixed(3) + ')';
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.moveTo(nodes[i].x, nodes[i].y);
+              ctx.lineTo(nodes[j].x, nodes[j].y);
+              ctx.stroke();
+            }
+          }
+        }
+
+        for (var k = 0; k < nodes.length; k++) {
+          ctx.fillStyle = 'rgba(' + INK + ',0.32)';
+          ctx.beginPath();
+          ctx.arc(nodes[k].x, nodes[k].y, nodes[k].r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        for (var p = 0; p < packets.length; p++) {
+          var pk = packets[p];
+          var a = nodes[pk.a], b = nodes[pk.b];
+          if (!a || !b) continue;
+          var x = a.x + (b.x - a.x) * pk.t;
+          var y = a.y + (b.y - a.y) * pk.t;
+
+          ctx.strokeStyle = ACCENT;
+          ctx.globalAlpha = 0.24;
+          ctx.lineWidth = 1.4;
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(x, y);
+          ctx.stroke();
+
+          ctx.globalAlpha = 0.92;
+          ctx.fillStyle = ACCENT;
+          ctx.beginPath();
+          ctx.arc(x, y, 3.2, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.globalAlpha = 1;
+        }
+      }
+
+      function loop(ts) {
+        var dt = last ? Math.min((ts - last) / 1000, 0.05) : 0;
+        last = ts;
+        step(dt);
+        draw();
+        raf = requestAnimationFrame(loop);
+      }
+
+      function start() { if (raf || reduce.matches) return; last = 0; raf = requestAnimationFrame(loop); }
+      function stop() { if (raf) cancelAnimationFrame(raf); raf = null; }
+
+      resize();
+      start();
+
+      if (typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(resize).observe(hero);
+      } else {
+        window.addEventListener('resize', resize);
+      }
+
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) stop(); else start();
+      });
+
+      if (typeof IntersectionObserver !== 'undefined') {
+        new IntersectionObserver(function (entries) {
+          if (entries[0].isIntersecting) start(); else stop();
+        }, { threshold: 0 }).observe(hero);
+      }
+
+      reduce.addEventListener('change', function () {
+        if (reduce.matches) { stop(); draw(); } else start();
+      });
+    })();
+  </script>
+</body>
+
+</html>
