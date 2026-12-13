@@ -250,7 +250,7 @@ async function handleContact(req, res) {
     ok: true,
     id: inquiry.id,
     emailSent,
-    whatsappUrl: `https://wa.me/6285891218000?text=${waText}`,
+    whatsappUrl: `https://wa.me/6285776589788?text=${waText}`,
   });
 }
 
