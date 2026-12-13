@@ -1,8 +1,8 @@
 {
-  "name": "moka-solutions-digital",
+  "name": "moka-solution-digital",
   "version": "1.0.0",
   "private": true,
-  "description": "Website dan backend API untuk Moka Solutions Digital",
+  "description": "Website dan backend API untuk Moka Solution Digital",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

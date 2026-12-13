@@ -168,7 +168,7 @@ async function notifyEmail(inquiry) {
       from: RESEND_FROM_EMAIL,
       to: [CONTACT_TO_EMAIL],
       reply_to: inquiry.email,
-      subject: `[Moka Solutions Digital] Konsultasi ${inquiry.id} - ${inquiry.name}`,
+      subject: `[Moka Solution Digital] Konsultasi ${inquiry.id} - ${inquiry.name}`,
       text,
     }),
   });
@@ -243,7 +243,7 @@ async function handleContact(req, res) {
 
   const emailSent = await notifyEmail(inquiry);
   const waText = encodeURIComponent(
-    `Halo Moka Solutions Digital, saya ${inquiry.name} (Ref: ${inquiry.id}). ${inquiry.message}`,
+    `Halo Moka Solution Digital, saya ${inquiry.name} (Ref: ${inquiry.id}). ${inquiry.message}`,
   );
 
   sendJson(res, 201, {
@@ -283,7 +283,7 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'GET' && pathname === '/api/health') {
       sendJson(res, 200, {
         ok: true,
-        service: 'moka-solutions-digital',
+        service: 'moka-solution-digital',
         timestamp: new Date().toISOString(),
         emailNotificationsConfigured: Boolean(RESEND_API_KEY),
       });
@@ -323,5 +323,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  process.stdout.write(`Moka Solutions Digital server running at http://localhost:${PORT}\n`);
+  process.stdout.write(`Moka Solution Digital server running at http://localhost:${PORT}\n`);
 });
