@@ -2420,7 +2420,7 @@
           return;
         }
 
-        if (window.location.protocol === 'file:') {
+        if (window.location.protocol === 'file:' || window.location.hostname.endsWith('.github.io')) {
           var mailBody = [
             t('f.l.name') + ': ' + nama,
             t('f.l.company') + ': ' + (perusahaan || '-'),
